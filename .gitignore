@@ -12,3 +12,6 @@
 
 ## cargo crates
 !crates/**
+
+# Frontend
+!frontend/**
