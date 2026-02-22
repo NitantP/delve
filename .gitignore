@@ -6,6 +6,9 @@
 !.gitignore
 
 # Backend
+## configuration
+!rust-toolchain.toml
+
 ## cargo workspace
 !Cargo.toml
 !Cargo.lock
@@ -15,3 +18,8 @@
 
 # Frontend
 !frontend/**
+
+# Build/CI
+## Docker
+!.dockerignore
+!Dockerfile

@@ -1,0 +1,22 @@
+*
+
+# Backend
+## configuration
+!/rust-toolchain.toml
+
+## cargo workspace
+!/Cargo.toml
+!/Cargo.lock
+
+## cargo crates
+!/crates
+
+# Frontend
+!/frontend
+
+# Nested exclusions
+**/target
+**/dist
+**/.gitignore
+**/*.md
+**/node_modules
