@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+  "crates/delve-emulator",
+  "crates/delve-server",
+  "crates/delve-wasm"
+]

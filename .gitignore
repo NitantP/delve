@@ -4,3 +4,11 @@
 
 # git
 !.gitignore
+
+# Backend
+## cargo workspace
+!Cargo.toml
+!Cargo.lock
+
+## cargo crates
+!crates/**
